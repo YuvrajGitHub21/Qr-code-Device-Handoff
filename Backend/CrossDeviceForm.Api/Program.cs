@@ -16,7 +16,13 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddCors(opt =>
 {
     opt.AddDefaultPolicy(p => p
-        .WithOrigins("http://localhost:5173") // Vite dev
+        .WithOrigins(
+            "http://localhost:5173", 
+            "http://localhost:5174", 
+            "http://localhost:5175",
+            "http://192.168.29.204:5173",
+            "http://192.168.29.204:5174", 
+            "http://192.168.29.204:5175") // Allow both localhost and network access
         .AllowAnyHeader()
         .AllowAnyMethod()
         .AllowCredentials());
