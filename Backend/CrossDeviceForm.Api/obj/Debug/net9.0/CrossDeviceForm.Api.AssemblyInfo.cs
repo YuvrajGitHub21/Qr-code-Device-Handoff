@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CrossDeviceForm.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dd16675f19506b3df79fa858a78d472710f06aa6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a4f30c86becace7475298f587139e180be589e69")]
 [assembly: System.Reflection.AssemblyProductAttribute("CrossDeviceForm.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CrossDeviceForm.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
